@@ -1,6 +1,6 @@
 # 依赖库
 node_modules/
-
+.svelte-kit/
 # 编译输出
 dist/
 dist-ssr/
